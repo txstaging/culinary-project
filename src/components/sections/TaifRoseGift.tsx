@@ -8,7 +8,7 @@ export default function TaifRoseGift() {
       {"\n"}
       <div className={"header"}>
         {"\n"}
-        <div className={"eyebrow"}>{"مبادرات ملف الترشيح"}</div>
+        <div className={"eyebrow"}>{"المعهد الملكي للفنون التطبيقية"}</div>
         {"\n"}
         <div className={"award"}>
           {"\n"}

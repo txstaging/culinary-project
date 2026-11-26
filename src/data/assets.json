@@ -203,5 +203,30 @@
     "file": "/media/background-8-96d523769fdf.jpg",
     "sha256": "96d523769fdf0c704b5a444ffab374bf08977e05f7b892b17d9382185b28b07f",
     "bytes": 999194
+  },
+  {
+    "file": "/media/home-e4bada03bc46.png",
+    "sha256": "e4bada03bc46732dadb29273ed0c1bf8e3e3edf8da0476199aa9b6177e9f8d8a",
+    "bytes": 14208
+  },
+  {
+    "file": "/media/stakeholders-workshop-f67ac955be50.webp",
+    "sha256": "f67ac955be50e3d0f24602d365f5c68685cf1ee3b482f200d8aac68be91f2a53",
+    "bytes": 277874
+  },
+  {
+    "file": "/media/stakeholders-workshop-e2409517f42b.webp",
+    "sha256": "e2409517f42b8dbacaa0f00ca9cef03821d86263b3d15c61fdb84dd46278e248",
+    "bytes": 159506
+  },
+  {
+    "file": "/media/stakeholders-workshop-a8851c4c7da3.webp",
+    "sha256": "a8851c4c7da379c6f5661dac35270c89e0bc6331b946d9f6c04b8985ea4c5dad",
+    "bytes": 77900
+  },
+  {
+    "file": "/media/stakeholders-workshop-b6ba11c037e1.webp",
+    "sha256": "b6ba11c037e1adee9f7b45a0ad6eba064497f64f5fb8816ce64e8ba87999e470",
+    "bytes": 103966
   }
 ]

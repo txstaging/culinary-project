@@ -39,6 +39,14 @@ export default function NominationFile() {
               }
             </p>
             {"\n"}
+            <a
+              className="nomination-pdf-button"
+              href="/downloads/Jeddah-Taif-Candidate-2027.pdf"
+              download="Jeddah-Taif-Candidate-2027.pdf"
+              aria-label="تحميل ملف الترشيح PDF"
+            >
+              استعراض ملف الترشيح <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </div>

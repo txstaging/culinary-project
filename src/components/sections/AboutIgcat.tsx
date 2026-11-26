@@ -12,6 +12,7 @@ export default function AboutIgcat() {
               src={"/media/about-igcat-b6c54f3e563c.png"}
               alt={"ترشيح جدة والطائف كمنطقة طهي عالمية"}
             />
+            <span className="igcat-card-label">IGCAT</span>
             {"\n      "}
           </div>
           {"\n      "}

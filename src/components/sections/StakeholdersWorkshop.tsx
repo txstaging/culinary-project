@@ -11,7 +11,7 @@ export default function StakeholdersWorkshop() {
           {"\n    "}
           <div className={"tx-stakeholders__copy"}>
             {"\n      "}
-            <span className={"tx-eyeline"}>{"ورش العمل والمشاركة"}</span>
+            <span className={"tx-eyeline"}>{"تحضير لملف الترشيح مع أصحاب المصلحة"}</span>
             {"\n      "}
             <h2 id={"tx-workshop-title"}>{"ورشة عمل مع أصحاب المصلحة"}</h2>
             {"\n      "}
@@ -30,11 +30,32 @@ export default function StakeholdersWorkshop() {
           </div>
           {"\n    "}
           <figure className={"tx-stakeholders__figure"}>
-            <img
-              className={"tx-stakeholders__photo"}
-              src={"/media/stakeholders-workshop-3f644f8bbf54.jpg"}
-              alt={"صورة جماعية لورشة عمل أصحاب المصلحة"}
-            />
+            <div className="tx-workshop-gallery" role="group" aria-label="صور ورشة العمل">
+              <img
+                className="tx-stakeholders__photo"
+                src="/media/stakeholders-workshop-f67ac955be50.webp"
+                alt="صورة جماعية لأصحاب المصلحة"
+                loading="lazy"
+              />
+              <img
+                className="tx-stakeholders__photo"
+                src="/media/stakeholders-workshop-e2409517f42b.webp"
+                alt="عرض تقديمي خلال الورشة"
+                loading="lazy"
+              />
+              <img
+                className="tx-stakeholders__photo"
+                src="/media/stakeholders-workshop-a8851c4c7da3.webp"
+                alt="كلمة خلال ورشة العمل"
+                loading="lazy"
+              />
+              <img
+                className="tx-stakeholders__photo"
+                src="/media/stakeholders-workshop-b6ba11c037e1.webp"
+                alt="مناقشات أصحاب المصلحة"
+                loading="lazy"
+              />
+            </div>
             <figcaption className={"tx-stakeholders__date"}>{"02 نوفمبر 2025"}</figcaption>
           </figure>
           {"\n  "}

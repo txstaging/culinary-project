@@ -61,11 +61,11 @@ export default function ExecutiveCommittee() {
             <div className={"tx-logo-frame"}>
               <img
                 src={"/media/executive-committee-69682098c3c6.webp"}
-                alt={"شعار جهة مشاركة"}
+                alt={"شعار مؤسسة عبدالله الثقفي العلمية للدراسات والبحوث"}
                 loading={"lazy"}
               />
             </div>
-            <h3>{"جهة مشاركة"}</h3>
+            <h3>{"مؤسسة عبدالله الثقفي العلمية للدراسات والبحوث"}</h3>
           </article>
           {"\n"}
           <article className={"tx-logo-card committee"}>

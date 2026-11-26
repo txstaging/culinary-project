@@ -9,8 +9,6 @@ export default function Hero() {
       <div className={"content"}>
         <div className={"copy"}>
           {"\n  "}
-          <span className={"eyebrow"}>{"نحو منطقة عالمية لفنون الطهي"}</span>
-          {"\n  "}
           <h1 className={"hero-welcome"}>
             {"مرحبًا بكم "}
             <span className={"hero-subtitle"}>

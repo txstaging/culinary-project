@@ -15,8 +15,8 @@ export default function JoinJourney() {
               "معاً نبني مستقبلاً يحتفي بالتراث ويصنع فرصاً مستدامة للأجيال القادمة، يجمع بين فنون الطهي والثقافة والسياحة المستدامة."
             }
           </p>
-          <a className={"journey-action"} href="#home">
-            {"العودة للأعلى "}
+          <a className={"journey-action"} href="https://guide.org.sa/ar/private-tours" target="_blank" rel="noopener">
+            {"انضم إلى رحلتنا "}
             <svg
               aria-hidden={"true"}
               fill={"none"}
@@ -24,7 +24,7 @@ export default function JoinJourney() {
               strokeWidth={"2"}
               viewBox={"0 0 24 24"}
             >
-              <path d={"M12 19V5m-7 7 7-7 7 7"}></path>
+              <path d={"M19 12H5m7-7-7 7 7 7"}></path>
             </svg>
           </a>
         </div>
