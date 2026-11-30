@@ -1,6 +1,9 @@
-export default function SiteFooter() {
+import { getT } from "@/i18n/server";
+
+export default async function SiteFooter() {
+  const t = await getT();
   return (
-    <footer className={"tx-site-footer"} id={"site-footer"} dir={"rtl"} aria-label={"تذييل الموقع"}>
+    <footer className={"tx-site-footer"} id={"site-footer"} dir={t("rtl", "ltr")} aria-label={t("تذييل الموقع", "Site footer")}>
       {"\n  "}
       <div className={"tx-footer-inner"}>
         {"\n    "}
@@ -8,22 +11,22 @@ export default function SiteFooter() {
           {"\n      "}
           <div className={"tx-footer-about"}>
             {"\n        "}
-            <span className={"tx-footer-eyebrow"}>{"جدة والطائف"}</span>
+            <span className={"tx-footer-eyebrow"}>{t("جدة والطائف", "Jeddah & Taif")}</span>
             {"\n        "}
-            <h2>{"منطقة طهي عالمية"}</h2>
+            <h2>{t("منطقة طهي عالمية", "World Region of Gastronomy")}</h2>
             {"\n        "}
             <p>
               {
-                "رحلة تجمع التراث الغذائي والثقافة المحلية والسياحة المستدامة، وتُبرز هوية جدة والطائف ومبادراتهما على المستوى الدولي."
+                t("رحلة تجمع التراث الغذائي والثقافة المحلية والسياحة المستدامة، وتُبرز هوية جدة والطائف ومبادراتهما على المستوى الدولي.", "A journey that brings together culinary heritage, local culture and sustainable tourism, showcasing the identity and initiatives of Jeddah and Taif on the international stage.")
               }
             </p>
             {"\n        "}
             <a
               className={"tx-footer-top-link"}
               href={"#home"}
-              aria-label={"العودة إلى أعلى الصفحة"}
+              aria-label={t("العودة إلى أعلى الصفحة", "Back to top of page")}
             >
-              {"العودة للأعلى "}
+              {t("العودة للأعلى ", "Back to top ")}
               <span aria-hidden={"true"}>{"↑"}</span>
             </a>
             {"\n      "}
@@ -31,17 +34,17 @@ export default function SiteFooter() {
           {"\n      "}
           <div className={"tx-footer-links"}>
             {"\n        "}
-            <h3>{"استكشف المشروع"}</h3>
+            <h3>{t("استكشف المشروع", "Explore the Project")}</h3>
             {"\n        "}
-            <nav aria-label={"روابط المشروع في الفوتر"}>
+            <nav aria-label={t("روابط المشروع في الفوتر", "Project links in footer")}>
               {"\n          "}
-              <a href={"#about-igcat"}>{"عن المعهد"}</a>
+              <a href={"#about-igcat"}>{t("عن المعهد", "About IGCAT")}</a>
               {"\n          "}
-              <a href={"#why-gastronomy"}>{"فنون الطهي"}</a>
+              <a href={"#why-gastronomy"}>{t("فنون الطهي", "Gastronomy")}</a>
               {"\n          "}
-              <a href={"#standards"}>{"المعايير"}</a>
+              <a href={"#standards"}>{t("المعايير", "Criteria")}</a>
               {"\n          "}
-              <a href={"#stakeholders-workshop"}>{"ورش العمل"}</a>
+              <a href={"#stakeholders-workshop"}>{t("ورش العمل", "Workshops")}</a>
               {"\n        "}
             </nav>
             {"\n      "}
@@ -49,17 +52,17 @@ export default function SiteFooter() {
           {"\n      "}
           <div className={"tx-footer-links"}>
             {"\n        "}
-            <h3>{"المبادرات والأنشطة"}</h3>
+            <h3>{t("المبادرات والأنشطة", "Initiatives and Activities")}</h3>
             {"\n        "}
-            <nav aria-label={"روابط المبادرات في الفوتر"}>
+            <nav aria-label={t("روابط المبادرات في الفوتر", "Initiative links in footer")}>
               {"\n          "}
-              <a href={"#nomination-file"}>{"ملف الترشيح"}</a>
+              <a href={"#nomination-file"}>{t("ملف الترشيح", "Bid Book")}</a>
               {"\n          "}
-              <a href={"#jury-visit"}>{"لجنة التحكيم"}</a>
+              <a href={"#jury-visit"}>{t("لجنة التحكيم", "The Jury")}</a>
               {"\n          "}
-              <a href={"#world-food-gift"}>{"هدايا الطعام"}</a>
+              <a href={"#world-food-gift"}>{t("هدايا الطعام", "Food Gifts")}</a>
               {"\n          "}
-              <a href={"#feeding-planet-initiatives"}>{"إطعام الكوكب"}</a>
+              <a href={"#feeding-planet-initiatives"}>{t("إطعام الكوكب", "Feeding the Planet")}</a>
               {"\n        "}
             </nav>
             {"\n      "}
@@ -69,9 +72,9 @@ export default function SiteFooter() {
         {"\n    "}
         <div className={"tx-footer-bottom"}>
           {"\n      "}
-          <span>{"© 2026 مشروع جدة والطائف – منطقة طهي عالمية"}</span>
+          <span>{t("© 2026 مشروع جدة والطائف – منطقة طهي عالمية", "© 2026 Jeddah & Taif – World Region of Gastronomy")}</span>
           {"\n      "}
-          <span>{"تراث أصيل · مستقبل مستدام"}</span>
+          <span>{t("تراث أصيل · مستقبل مستدام", "Authentic Heritage · Sustainable Future")}</span>
           {"\n    "}
         </div>
         {"\n  "}

@@ -1,8 +1,10 @@
 import SiteHeader from "../SiteHeader";
+import { getT } from "@/i18n/server";
 
-export default function Hero() {
+export default async function Hero() {
+  const t = await getT();
   return (
-    <section className={"hero"} id={"home"} aria-label={"الصفحة الرئيسية"}>
+    <section className={"hero"} id={"home"} aria-label={t("الصفحة الرئيسية", "Home")}>
       {"\n"}
       <SiteHeader />
       {"\n"}
@@ -10,26 +12,27 @@ export default function Hero() {
         <div className={"copy"}>
           {"\n  "}
           <h1 className={"hero-welcome"}>
-            {"مرحبًا بكم "}
+            {t("مرحبًا بكم ", "Welcome ")}
             <span className={"hero-subtitle"}>
-              {"في الموقع الرسمي"}
+              {t("في الموقع الرسمي", "to the official website of")}
               <br />
-              {"جدة والطائف منطقة طهي عالمية"}
+              {t("جدة والطائف منطقة طهي عالمية", "Jeddah & Taif, World Region of Gastronomy")}
             </span>
           </h1>
           {"\n  "}
           <p className={"description"}>
-            {
-              "أعلن المعهد الدولي لفنون الطهي والثقافة والسياحة (IGCAT) فوز جدة والطائف بلقب منطقة طهي عالمية لعام 2027، في إنجاز يعكس تكامل جدة والطائف كنموذج لفنون الطهي يجمع بين الموروث البحري والهوية الزراعية والتنوع الثقافي والابتكار المعاصر."
-            }
+            {t(
+              "أعلن المعهد الدولي لفنون الطهي والثقافة والسياحة (IGCAT) فوز جدة والطائف بلقب منطقة طهي عالمية لعام 2027، في إنجاز يعكس تكامل جدة والطائف كنموذج لفنون الطهي يجمع بين الموروث البحري والهوية الزراعية والتنوع الثقافي والابتكار المعاصر.",
+              "The International Institute of Gastronomy, Culture, Arts and Tourism (IGCAT) has announced Jeddah and Taif as the World Region of Gastronomy 2027, an achievement that reflects how the two cities together form a model of gastronomy uniting maritime heritage, agricultural identity, cultural diversity and contemporary innovation.",
+            )}
           </p>
           {"\n  "}
           <div className={"buttons"}>
             <a className={"btn btn-primary"} href={"#about-igcat"}>
-              {"استكشف الرحلة"}
+              {t("استكشف الرحلة", "Explore the Journey")}
             </a>
             <a className={"btn btn-outline"} href={"#join-journey"}>
-              {"كن جزءًا من الرحلة"}
+              {t("كن جزءًا من الرحلة", "Be Part of the Journey")}
             </a>
           </div>
           {"\n"}

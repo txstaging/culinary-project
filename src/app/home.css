@@ -4666,3 +4666,76 @@ body.tx-in-details {
     width: 58px;
   }
 }
+
+/* زر تبديل اللغة (عربي / EN) في هيدر الصفحة الرئيسية وهيدر صفحة التفاصيل */
+.lang-toggle {
+  flex: none;
+  position: relative;
+  z-index: 3;
+  min-width: 46px;
+  min-height: 40px;
+  padding: 7px 12px;
+  border: 1px solid #ffffff70;
+  border-radius: 10px;
+  background: #0004;
+  color: #fff;
+  font: 800 14px/1 "Cairo", Tahoma, Arial, sans-serif;
+  cursor: pointer;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.lang-toggle:hover {
+  color: #ffac54;
+  border-color: #ffac54;
+}
+.lang-toggle:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+.lang-toggle[aria-busy="true"] {
+  opacity: 0.6;
+  cursor: progress;
+}
+#tx-detail-header .tx-details-nav {
+  grid-template-columns: 165px minmax(0, 1fr) 400px;
+}
+#tx-detail-header .tx-details-controls {
+  gap: 14px;
+}
+@media (max-width: 1250px) {
+  #tx-detail-header .tx-details-nav {
+    grid-template-columns: 130px minmax(0, 1fr) 330px;
+  }
+  #tx-detail-header .tx-details-controls {
+    gap: 10px;
+  }
+}
+@media (max-width: 950px) {
+  #tx-detail-header .tx-details-nav {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+}
+@media (max-width: 880px) {
+  .lang-toggle {
+    min-width: 40px;
+    min-height: 34px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 520px) {
+  .lang-toggle {
+    min-width: 36px;
+    min-height: 32px;
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  #tx-detail-header .tx-details-controls {
+    gap: 6px;
+  }
+}
+/* The hero header is a grid (home-v10.css); give the language toggle its own column */
+body .hero > .header {
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+}

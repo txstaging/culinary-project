@@ -1,48 +1,50 @@
 import FeedingPlanetInitiatives from "@/components/sections/FeedingPlanetInitiatives";
+import { getT } from "@/i18n/server";
 
-export default function CriteriaContent() {
+export default async function CriteriaContent() {
+  const t = await getT();
   return (
     <>
       <a className={"back-home"} href="/#igcat-standards-heading" target="_parent">
-        {"↩ العودة إلى الصفحة الرئيسية"}
+        {t("↩ العودة إلى الصفحة الرئيسية", "↩ Back to Home")}
       </a>
       <header className={"intro"}>
-        <div className={"kicker"}>{"معايير منظمة IGCAT"}</div>
-        <h1>{"المعايير الستة"}</h1>
+        <div className={"kicker"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+        <h1>{t("المعايير الستة", "The Six Criteria")}</h1>
         <p>
-          {"ستة معايير متكاملة تجعل من فنون الطهي رافدًا للثقافة والمجتمع والاقتصاد والاستدامة."}
+          {t("ستة معايير متكاملة تجعل من فنون الطهي رافدًا للثقافة والمجتمع والاقتصاد والاستدامة.", "Six integrated criteria that make gastronomy a driving force for culture, society, the economy and sustainability.")}
         </p>
       </header>
-      <nav className={"nav"} aria-label={"التنقل بين المعايير"}>
-        <a href={"#criterion-01"}>{"01 — إطعام الكوكب"}</a>
-        <a href={"#criterion-02"}>{"02 — الابتكار والإبداع وفرص العمل"}</a>
-        <a href={"#criterion-03"}>{"03 — التعليم للمستقبل"}</a>
-        <a href={"#criterion-04"}>{"04 — السياحة المتوازنة والمستدامة"}</a>
-        <a href={"#criterion-05"}>{"05 — ربط الحضر بالريف"}</a>
-        <a href={"#criterion-06"}>{"06 — الرفاهية ونمط الحياة الصحي"}</a>
+      <nav className={"nav"} aria-label={t("التنقل بين المعايير", "Criteria navigation")}>
+        <a href={"#criterion-01"}>{t("01 — إطعام الكوكب", "01 — Feeding the Planet")}</a>
+        <a href={"#criterion-02"}>{t("02 — الابتكار والإبداع وفرص العمل", "02 — Innovation, Creativity and Jobs")}</a>
+        <a href={"#criterion-03"}>{t("03 — التعليم للمستقبل", "03 — Education for the Future")}</a>
+        <a href={"#criterion-04"}>{t("04 — السياحة المتوازنة والمستدامة", "04 — Balanced and Sustainable Tourism")}</a>
+        <a href={"#criterion-05"}>{t("05 — ربط الحضر بالريف", "05 — Urban–Rural Linkages")}</a>
+        <a href={"#criterion-06"}>{t("06 — الرفاهية ونمط الحياة الصحي", "06 — Well-being and Healthy Lifestyles")}</a>
       </nav>
       <main>
         <section className={"standard"} id={"criterion-01"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"إطعام الكوكب"}</h2>
-              <p>{"خمسة محاور مترابطة لتعزيز نظام غذائي مستدام، وصون الموارد والمعرفة المحلية."}</p>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("إطعام الكوكب", "Feeding the Planet")}</h2>
+              <p>{t("خمسة محاور مترابطة لتعزيز نظام غذائي مستدام، وصون الموارد والمعرفة المحلية.", "Five interconnected pillars to promote a sustainable food system and safeguard local resources and knowledge.")}</p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"01"}</div>
               <div className={"number-label"}>
-                {"المعيار الأول"}
+                {t("المعيار الأول", "Criterion One")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -57,8 +59,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"الأمن الغذائي"}</h3>
-              <p>{"استراتيجيات لضمان توفر الغذاء الصحي للجميع."}</p>
+              <h3>{t("الأمن الغذائي", "Food Security")}</h3>
+              <p>{t("استراتيجيات لضمان توفر الغذاء الصحي للجميع.", "Strategies to ensure healthy food is available to all.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -70,8 +72,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"الزراعة المستدامة"}</h3>
-              <p>{"تقليل المبيدات، الحفاظ على التربة، وتنوع المحاصيل."}</p>
+              <h3>{t("الزراعة المستدامة", "Sustainable Agriculture")}</h3>
+              <p>{t("تقليل المبيدات، الحفاظ على التربة، وتنوع المحاصيل.", "Reducing pesticides, conserving soil and diversifying crops.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -83,8 +85,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"التنوع الحيوي"}</h3>
-              <p>{"حماية التنوع الحيوي والمحاصيل المحلية."}</p>
+              <h3>{t("التنوع الحيوي", "Biodiversity")}</h3>
+              <p>{t("حماية التنوع الحيوي والمحاصيل المحلية.", "Protecting biodiversity and local crops.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -96,8 +98,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"الهدر الغذائي"}</h3>
-              <p>{"سياسات لإعادة التوزيع والتقليل من الفاقد."}</p>
+              <h3>{t("الهدر الغذائي", "Food Waste")}</h3>
+              <p>{t("سياسات لإعادة التوزيع والتقليل من الفاقد.", "Policies for redistribution and reducing food loss.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -109,12 +111,12 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"المعرفة التقليدية"}</h3>
-              <p>{"حماية طرق الزراعة التقليدية والبذور المحلية."}</p>
+              <h3>{t("المعرفة التقليدية", "Traditional Knowledge")}</h3>
+              <p>{t("حماية طرق الزراعة التقليدية والبذور المحلية.", "Protecting traditional farming methods and local seeds.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"خمسة محاور أساسية"}</span>
+            <span>{t("خمسة محاور أساسية", "Five core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>
@@ -128,28 +130,28 @@ export default function CriteriaContent() {
         <section className={"standard"} id={"criterion-02"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"الابتكار والإبداع وفرص العمل"}</h2>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("الابتكار والإبداع وفرص العمل", "Innovation, Creativity and Jobs")}</h2>
               <p>
                 {
-                  "ستة محاور مترابطة لدعم الابتكار، وتطوير المشاريع والمنتجات المحلية، والحفاظ على التراث الغذائي."
+                  t("ستة محاور مترابطة لدعم الابتكار، وتطوير المشاريع والمنتجات المحلية، والحفاظ على التراث الغذائي.", "Six interconnected pillars to support innovation, develop local enterprises and products, and preserve food heritage.")
                 }
               </p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"02"}</div>
               <div className={"number-label"}>
-                {"المعيار الثاني"}
+                {t("المعيار الثاني", "Criterion Two")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -164,8 +166,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"المنتجات المبتكرة"}</h3>
-              <p>{"تطوير منتجات جديدة ترتبط بالتراث."}</p>
+              <h3>{t("المنتجات المبتكرة", "Innovative Products")}</h3>
+              <p>{t("تطوير منتجات جديدة ترتبط بالتراث.", "Developing new products rooted in heritage.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -177,8 +179,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"ريادة الأعمال"}</h3>
-              <p>{"دعم المشاريع الصغيرة والمتوسطة في قطاع الأغذية."}</p>
+              <h3>{t("ريادة الأعمال", "Entrepreneurship")}</h3>
+              <p>{t("دعم المشاريع الصغيرة والمتوسطة في قطاع الأغذية.", "Supporting small and medium-sized enterprises in the food sector.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -190,8 +192,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"حماية التراث"}</h3>
-              <p>{"تسجيل الأطعمة ضمن مؤشرات جغرافية محمية."}</p>
+              <h3>{t("حماية التراث", "Heritage Protection")}</h3>
+              <p>{t("تسجيل الأطعمة ضمن مؤشرات جغرافية محمية.", "Registering foods under protected geographical indications.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -203,8 +205,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"التحول الرقمي"}</h3>
-              <p>{"التجارة الإلكترونية والتسويق الرقمي للأطعمة المحلية."}</p>
+              <h3>{t("التحول الرقمي", "Digital Transformation")}</h3>
+              <p>{t("التجارة الإلكترونية والتسويق الرقمي للأطعمة المحلية.", "E-commerce and digital marketing for local foods.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -216,8 +218,8 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"الفعاليات والمهرجانات"}</h3>
-              <p>{"منصات للترويج والابتكار الثقافي والغذائي."}</p>
+              <h3>{t("الفعاليات والمهرجانات", "Events and Festivals")}</h3>
+              <p>{t("منصات للترويج والابتكار الثقافي والغذائي.", "Platforms for promotion and for cultural and culinary innovation.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -228,12 +230,12 @@ export default function CriteriaContent() {
                   <path d={"M4 19V5h16v14ZM8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"المعرفة التقليدية"}</h3>
-              <p>{"حماية طرق الزراعة القديمة والبذور المحلية."}</p>
+              <h3>{t("المعرفة التقليدية", "Traditional Knowledge")}</h3>
+              <p>{t("حماية طرق الزراعة القديمة والبذور المحلية.", "Protecting age-old farming methods and local seeds.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"ستة محاور أساسية"}</span>
+            <span>{t("ستة محاور أساسية", "Six core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>
@@ -246,24 +248,24 @@ export default function CriteriaContent() {
         <section className={"standard"} id={"criterion-03"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"التعليم للمستقبل"}</h2>
-              <p>{"ستة محاور تربط التعليم بالممارسات الغذائية الصحية والمعرفة المجتمعية."}</p>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("التعليم للمستقبل", "Education for the Future")}</h2>
+              <p>{t("ستة محاور تربط التعليم بالممارسات الغذائية الصحية والمعرفة المجتمعية.", "Six pillars linking education with healthy food practices and community knowledge.")}</p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"03"}</div>
               <div className={"number-label"}>
-                {"المعيار الثالث"}
+                {t("المعيار الثالث", "Criterion Three")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -278,8 +280,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"التجارب العملية"}</h3>
-              <p>{"حدائق مدرسية، طبخ، وأنشطة زراعية."}</p>
+              <h3>{t("التجارب العملية", "Hands-on Experiences")}</h3>
+              <p>{t("حدائق مدرسية، طبخ، وأنشطة زراعية.", "School gardens, cooking and farming activities.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -291,8 +293,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"التعليم العالي"}</h3>
-              <p>{"شراكات بين الجامعات والجهات الخاصة."}</p>
+              <h3>{t("التعليم العالي", "Higher Education")}</h3>
+              <p>{t("شراكات بين الجامعات والجهات الخاصة.", "Partnerships between universities and the private sector.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -304,8 +306,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"التعلّم المستمر"}</h3>
-              <p>{"ورش مجتمعية في غذاء مستدام."}</p>
+              <h3>{t("التعلّم المستمر", "Lifelong Learning")}</h3>
+              <p>{t("ورش مجتمعية في غذاء مستدام.", "Community workshops on sustainable food.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -317,8 +319,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"التوعية المجتمعية"}</h3>
-              <p>{"الحد من الهدر الغذائي وإعادة التدوير."}</p>
+              <h3>{t("التوعية المجتمعية", "Community Awareness")}</h3>
+              <p>{t("الحد من الهدر الغذائي وإعادة التدوير.", "Reducing food waste and promoting recycling.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -330,8 +332,8 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"التغذية المدرسية"}</h3>
-              <p>{"توفير وجبات صحية وتقليل السكر والملح."}</p>
+              <h3>{t("التغذية المدرسية", "School Nutrition")}</h3>
+              <p>{t("توفير وجبات صحية وتقليل السكر والملح.", "Providing healthy meals with less sugar and salt.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -342,12 +344,12 @@ export default function CriteriaContent() {
                   <path d={"M4 19V5h16v14ZM8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"المناهج المدرسية"}</h3>
-              <p>{"دمج الغذاء والصحة في التعليم."}</p>
+              <h3>{t("المناهج المدرسية", "School Curricula")}</h3>
+              <p>{t("دمج الغذاء والصحة في التعليم.", "Integrating food and health into education.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"ستة محاور أساسية"}</span>
+            <span>{t("ستة محاور أساسية", "Six core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>
@@ -360,24 +362,24 @@ export default function CriteriaContent() {
         <section className={"standard"} id={"criterion-04"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"السياحة المتوازنة والمستدامة"}</h2>
-              <p>{"ستة محاور تعزز السياحة الأصيلة وتحافظ على هوية المجتمعات والموارد."}</p>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("السياحة المتوازنة والمستدامة", "Balanced and Sustainable Tourism")}</h2>
+              <p>{t("ستة محاور تعزز السياحة الأصيلة وتحافظ على هوية المجتمعات والموارد.", "Six pillars that promote authentic tourism while preserving community identity and resources.")}</p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"04"}</div>
               <div className={"number-label"}>
-                {"المعيار الرابع"}
+                {t("المعيار الرابع", "Criterion Four")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -392,8 +394,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"تجربة السائح"}</h3>
-              <p>{"التركيز على الجودة بدل استهلاك الكمية."}</p>
+              <h3>{t("تجربة السائح", "Visitor Experience")}</h3>
+              <p>{t("التركيز على الجودة بدل استهلاك الكمية.", "Focusing on quality rather than volume.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -405,8 +407,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"دعم المحلية"}</h3>
-              <p>{"مطاعم وفنادق تستخدم منتجات محلية."}</p>
+              <h3>{t("دعم المحلية", "Supporting Local")}</h3>
+              <p>{t("مطاعم وفنادق تستخدم منتجات محلية.", "Restaurants and hotels that use local produce.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -418,8 +420,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"الضيافة"}</h3>
-              <p>{"تعزيز تجربة الزائر عبر الضيافة المرتبطة بالمطبخ المحلي."}</p>
+              <h3>{t("الضيافة", "Hospitality")}</h3>
+              <p>{t("تعزيز تجربة الزائر عبر الضيافة المرتبطة بالمطبخ المحلي.", "Enhancing the visitor experience through hospitality rooted in local cuisine.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -431,8 +433,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"الفعاليات الغذائية"}</h3>
-              <p>{"مهرجانات وأسواق محلية للأطعمة."}</p>
+              <h3>{t("الفعاليات الغذائية", "Food Events")}</h3>
+              <p>{t("مهرجانات وأسواق محلية للأطعمة.", "Local food festivals and markets.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -444,8 +446,8 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"إشراك الريف"}</h3>
-              <p>{"ربط القرى بالأنشطة السياحية لزيادة الدخل."}</p>
+              <h3>{t("إشراك الريف", "Rural Engagement")}</h3>
+              <p>{t("ربط القرى بالأنشطة السياحية لزيادة الدخل.", "Connecting villages with tourism activities to increase income.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -456,12 +458,12 @@ export default function CriteriaContent() {
                   <path d={"M4 19V5h16v14ZM8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"التوازن البيئي"}</h3>
-              <p>{"سياسات للتحكم في تدفق السياح وحماية الموارد."}</p>
+              <h3>{t("التوازن البيئي", "Environmental Balance")}</h3>
+              <p>{t("سياسات للتحكم في تدفق السياح وحماية الموارد.", "Policies to manage visitor flows and protect resources.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"ستة محاور أساسية"}</span>
+            <span>{t("ستة محاور أساسية", "Six core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>
@@ -474,24 +476,24 @@ export default function CriteriaContent() {
         <section className={"standard"} id={"criterion-05"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"ربط الحضر بالريف"}</h2>
-              <p>{"ستة محاور تقرّب المدن من الريف وتربط المعرفة الزراعية بالاقتصاد المحلي."}</p>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("ربط الحضر بالريف", "Urban–Rural Linkages")}</h2>
+              <p>{t("ستة محاور تقرّب المدن من الريف وتربط المعرفة الزراعية بالاقتصاد المحلي.", "Six pillars that bring cities closer to the countryside and link agricultural knowledge with the local economy.")}</p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"05"}</div>
               <div className={"number-label"}>
-                {"المعيار الخامس"}
+                {t("المعيار الخامس", "Criterion Five")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -506,8 +508,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"الزراعة الحضرية"}</h3>
-              <p>{"إنشاء حدائق ومزارع حضرية تعليمية."}</p>
+              <h3>{t("الزراعة الحضرية", "Urban Agriculture")}</h3>
+              <p>{t("إنشاء حدائق ومزارع حضرية تعليمية.", "Creating educational urban gardens and farms.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -519,8 +521,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"المعرفة التقليدية"}</h3>
-              <p>{"توثيق وحفظ العادات الغذائية الريفية."}</p>
+              <h3>{t("المعرفة التقليدية", "Traditional Knowledge")}</h3>
+              <p>{t("توثيق وحفظ العادات الغذائية الريفية.", "Documenting and preserving rural food traditions.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -532,8 +534,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"الحفاظ على التنوع"}</h3>
-              <p>{"بنوك بذور ومبادرات لحماية الأصناف المحلية."}</p>
+              <h3>{t("الحفاظ على التنوع", "Preserving Diversity")}</h3>
+              <p>{t("بنوك بذور ومبادرات لحماية الأصناف المحلية.", "Seed banks and initiatives to protect local varieties.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -545,8 +547,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"التكامل الاقتصادي"}</h3>
-              <p>{"إشراك المزارعين في أسواق المدن."}</p>
+              <h3>{t("التكامل الاقتصادي", "Economic Integration")}</h3>
+              <p>{t("إشراك المزارعين في أسواق المدن.", "Bringing farmers into urban markets.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -558,8 +560,8 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"البنية التحتية"}</h3>
-              <p>{"تسهيل الوصول للريف بشكل مستدام."}</p>
+              <h3>{t("البنية التحتية", "Infrastructure")}</h3>
+              <p>{t("تسهيل الوصول للريف بشكل مستدام.", "Enabling sustainable access to rural areas.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -570,12 +572,12 @@ export default function CriteriaContent() {
                   <path d={"M4 19V5h16v14ZM8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"تقريب الفجوة"}</h3>
-              <p>{"تعزيز فهم سكان المدن لمصدر غذائهم."}</p>
+              <h3>{t("تقريب الفجوة", "Bridging the Gap")}</h3>
+              <p>{t("تعزيز فهم سكان المدن لمصدر غذائهم.", "Helping city dwellers understand where their food comes from.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"ستة محاور أساسية"}</span>
+            <span>{t("ستة محاور أساسية", "Six core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>
@@ -588,26 +590,26 @@ export default function CriteriaContent() {
         <section className={"standard"} id={"criterion-06"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>
-              <div className={"eyebrow"}>{"معايير منظمة IGCAT"}</div>
-              <h2>{"الرفاهية ونمط الحياة الصحي"}</h2>
+              <div className={"eyebrow"}>{t("معايير منظمة IGCAT", "IGCAT Criteria")}</div>
+              <h2>{t("الرفاهية ونمط الحياة الصحي", "Well-being and Healthy Lifestyles")}</h2>
               <p>
-                {"ستة محاور لتعزيز الصحة والرفاهية، وترسيخ العادات المسؤولة والممارسات المستدامة."}
+                {t("ستة محاور لتعزيز الصحة والرفاهية، وترسيخ العادات المسؤولة والممارسات المستدامة.", "Six pillars to promote health and well-being and to embed responsible habits and sustainable practices.")}
               </p>
             </div>
             <div className={"numbergroup"}>
               <div className={"big-number"}>{"06"}</div>
               <div className={"number-label"}>
-                {"المعيار السادس"}
+                {t("المعيار السادس", "Criterion Six")}
                 <br />
-                {"من ستة معايير"}
+                {t("من ستة معايير", "of six criteria")}
               </div>
             </div>
           </div>
           <div className={"about"}>
-            <strong>{"عن المعايير"}</strong>
+            <strong>{t("عن المعايير", "About the Criteria")}</strong>
             <span>
               {
-                "تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT."
+                t("تم تقسيم كل معيار إلى مجموعة من المتطلبات التفصيلية، التي ينبغي استيفاؤها بالكامل لضمان تحقيق المعيار وفقًا لرؤية ومعايير منظمة IGCAT.", "Each criterion is divided into a set of detailed requirements, all of which must be met in full for the criterion to be achieved in line with IGCAT's vision and standards.")
               }
             </span>
           </div>
@@ -622,8 +624,8 @@ export default function CriteriaContent() {
                   <path d={"M9 8h6M9 12h6M9 16h4"}></path>
                 </svg>
               </div>
-              <h3>{"التجارب الصحية"}</h3>
-              <p>{"أنشطة مرتبطة بالطبيعة والرياضة المجتمعية."}</p>
+              <h3>{t("التجارب الصحية", "Healthy Experiences")}</h3>
+              <p>{t("أنشطة مرتبطة بالطبيعة والرياضة المجتمعية.", "Activities connected with nature and community sport.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -635,8 +637,8 @@ export default function CriteriaContent() {
                   <path d={"M8 8V5h8v3M4 13h16"}></path>
                 </svg>
               </div>
-              <h3>{"البيئة للصحة"}</h3>
-              <p>{"مساحات خضراء حضرية ومسارات للمشاة."}</p>
+              <h3>{t("البيئة للصحة", "Healthy Environments")}</h3>
+              <p>{t("مساحات خضراء حضرية ومسارات للمشاة.", "Urban green spaces and walking routes.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -648,8 +650,8 @@ export default function CriteriaContent() {
                   <path d={"m9 11 2 2 4-4"}></path>
                 </svg>
               </div>
-              <h3>{"الداعمة"}</h3>
-              <p>{"مساحات وحدائق وممرات تعزز النشاط اليومي."}</p>
+              <h3>{t("الداعمة", "Supportive Spaces")}</h3>
+              <p>{t("مساحات وحدائق وممرات تعزز النشاط اليومي.", "Spaces, parks and pathways that encourage everyday activity.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -661,8 +663,8 @@ export default function CriteriaContent() {
                   <path d={"M8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"الاستدامة البيئية"}</h3>
-              <p>{"تقليل البلاستيك، حماية النحل، والتشجير."}</p>
+              <h3>{t("الاستدامة البيئية", "Environmental Sustainability")}</h3>
+              <p>{t("تقليل البلاستيك، حماية النحل، والتشجير.", "Reducing plastic, protecting bees and planting trees.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -674,8 +676,8 @@ export default function CriteriaContent() {
                   <path d={"M7 2v6M17 2v6M3 10h18"}></path>
                 </svg>
               </div>
-              <h3>{"الشفافية الغذائية"}</h3>
-              <p>{"معلومات واضحة عن المكونات والقيمة الغذائية."}</p>
+              <h3>{t("الشفافية الغذائية", "Food Transparency")}</h3>
+              <p>{t("معلومات واضحة عن المكونات والقيمة الغذائية.", "Clear information on ingredients and nutritional value.")}</p>
             </article>
             <article className={"card"}>
               <div className={"card-top"}>
@@ -686,12 +688,12 @@ export default function CriteriaContent() {
                   <path d={"M4 19V5h16v14ZM8 9h8M8 13h8"}></path>
                 </svg>
               </div>
-              <h3>{"الصحة المجتمعية"}</h3>
-              <p>{"تعزيز الوعي الغذائي والأنماط الصحية."}</p>
+              <h3>{t("الصحة المجتمعية", "Community Health")}</h3>
+              <p>{t("تعزيز الوعي الغذائي والأنماط الصحية.", "Raising nutritional awareness and promoting healthy habits.")}</p>
             </article>
           </div>
           <div className={"bottom"}>
-            <span>{"ستة محاور أساسية"}</span>
+            <span>{t("ستة محاور أساسية", "Six core pillars")}</span>
             <span className={"rule"}></span>
             <span className={"bar"}></span>
             <span>

@@ -1,0 +1,121 @@
+/*
+ * English (left-to-right) overrides.
+ * Every rule is scoped to html[lang="en"], so the Arabic site renders exactly as before.
+ * Sections that pin `direction: rtl` are switched to ltr; text that is right-aligned for Arabic
+ * is aligned to the start; a few arrows, hover nudges and accent bars are mirrored.
+ */
+
+/* Sections and blocks that force right-to-left */
+html[lang="en"] .info-text,
+html[lang="en"] .info-top,
+html[lang="en"] .objectives-head,
+html[lang="en"] .taif-why,
+html[lang="en"] .tx-vision-section,
+html[lang="en"] .igcat-standards,
+html[lang="en"] .tx-stakeholders,
+html[lang="en"] .tx-network,
+html[lang="en"] .tx-site-footer,
+html[lang="en"] .nomination-design,
+html[lang="en"] .nomination-design .grid,
+html[lang="en"] .culinary-bridge-cta,
+html[lang="en"] .ig-v-photo .overlay,
+html[lang="en"] .fg2,
+html[lang="en"] .fg2-layout,
+html[lang="en"] .rose-section,
+html[lang="en"] .gov-section,
+html[lang="en"] .number-label,
+html[lang="en"] .igcat-initiatives,
+html[lang="en"] #tx-detail-header .tx-details-nav,
+html[lang="en"] #tx-detail-header .tx-details-controls {
+  direction: ltr;
+}
+
+/* Text aligned to the right for Arabic → aligned to the start (left) */
+html[lang="en"] .copy,
+html[lang="en"] .info-text,
+html[lang="en"] .objectives-head,
+html[lang="en"] .objectives-title-wrap,
+html[lang="en"] .taif-why__copy,
+html[lang="en"] .igcat-standards__card,
+html[lang="en"] .tx-stakeholders__copy,
+html[lang="en"] .tx-stakeholders__copy p,
+html[lang="en"] .tx-site-footer,
+html[lang="en"] .journey-copy,
+html[lang="en"] .nomination-design .copy,
+html[lang="en"] .ig-v-photo .overlay,
+html[lang="en"] .fg2-copy,
+html[lang="en"] .fg2-goals-head,
+html[lang="en"] .headingcopy,
+html[lang="en"] .card,
+html[lang="en"] .igcat-initiatives .ig-heading,
+html[lang="en"] .igcat-initiatives .ig-card > footer.ig-card-footer {
+  text-align: left;
+}
+
+/* The same, where the Arabic rule is !important */
+html[lang="en"] .tx-site-footer,
+html[lang="en"] .fg2-goals-head,
+html[lang="en"] .igcat-initiatives .ig-card > footer.ig-card-footer {
+  text-align: left !important;
+}
+
+/* Hero: the dark side of the overlay follows the text to the left */
+html[lang="en"] .hero::after {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(17, 14, 12, 0.94) 0%,
+      rgba(21, 17, 15, 0.82) 28%,
+      rgba(22, 18, 17, 0.38) 58%,
+      rgba(18, 15, 12, 0.11) 100%
+    ),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.56), transparent 21%, transparent 78%, rgba(0, 0, 0, 0.32));
+}
+@media (max-width: 880px) {
+  html[lang="en"] .hero::after {
+    background: linear-gradient(90deg, rgba(17, 14, 12, 0.9), rgba(17, 14, 12, 0.68) 70%, rgba(17, 14, 12, 0.4));
+  }
+}
+
+/* Footer: heading underline starts on the left; links nudge forward (right) on hover */
+html[lang="en"] .tx-site-footer .tx-footer-links h3::after {
+  right: auto;
+  left: 0;
+}
+html[lang="en"] .tx-site-footer .tx-footer-links a:hover {
+  transform: translateX(4px);
+}
+
+/* "Join Our Journey": the inline arrow points forward */
+html[lang="en"] .journey-action svg {
+  transform: scaleX(-1);
+}
+
+/* Food gift list: hover nudge forward */
+html[lang="en"] .fg2-list li:hover {
+  transform: translateX(6px);
+}
+
+/* Jury visit: accent bar on the start side; lightbox close button in the usual corner */
+html[lang="en"] .ig-v-bottom {
+  border-right: 0;
+  border-left: 3px solid var(--orange);
+}
+html[lang="en"] .ig-v-close {
+  left: auto;
+  right: 20px;
+}
+
+/* Criteria page: eyebrow dash keeps its gap before the text */
+html[lang="en"] .headingcopy .eyebrow:before {
+  margin-left: 0;
+  margin-right: 12px;
+}
+
+/* Criteria page: number label divider on the side facing the big number */
+html[lang="en"] .number-label {
+  border-right: 0;
+  padding-right: 0;
+  border-left: 2px solid var(--orange);
+  padding-left: 14px;
+}

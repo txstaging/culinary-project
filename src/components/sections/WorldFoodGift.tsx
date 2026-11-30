@@ -1,16 +1,20 @@
-export default function WorldFoodGift() {
+import { getT } from "@/i18n/server";
+
+export default async function WorldFoodGift() {
+  const t = await getT();
   return (
     <section aria-labelledby={"fg2-main-title"} className={"fg2"} id={"world-food-gift"}>
       <div className={"fg2-layout"}>
         <div className={"fg2-copy"}>
-          <h2 id={"fg2-main-title"}>{"تحدي هدايا الطعام العالمي"}</h2>
+          <h2 id={"fg2-main-title"}>{t("تحدي هدايا الطعام العالمي", "World Food Gift Challenge")}</h2>
           <div className={"fg2-title-line"}></div>
           <p className={"fg2-intro"}>
-            {
-              "يُعد تحدي هدايا الطعام العالمي مبادرة ضمن فعاليات الترشيح للقب، وتهدف إلى إبراز الهوية المحلية وتعزيز الحضور الدولي للمنطقة من خلال منتجات تعبّر عن الثقافة والموروث."
-            }
+            {t(
+              "يُعد تحدي هدايا الطعام العالمي مبادرة ضمن فعاليات الترشيح للقب، وتهدف إلى إبراز الهوية المحلية وتعزيز الحضور الدولي للمنطقة من خلال منتجات تعبّر عن الثقافة والموروث.",
+              "The World Food Gift Challenge is one of the initiatives within the bid for the title. It aims to showcase local identity and strengthen the region's international presence through products that express its culture and heritage.",
+            )}
           </p>
-          <h3 className={"fg2-goals-head"}>{"أهداف المشاركة"}</h3>
+          <h3 className={"fg2-goals-head"}>{t("أهداف المشاركة", "Aims of Participation")}</h3>
           <ul className={"fg2-list"}>
             <li>
               <span className={"fg2-icon"}>
@@ -27,7 +31,7 @@ export default function WorldFoodGift() {
                   <circle cx={"17"} cy={"5"} r={"2"}></circle>
                 </svg>
               </span>
-              <span>{"تعزيز السياحة المحلية."}</span>
+              <span>{t("تعزيز السياحة المحلية.", "Promoting local tourism.")}</span>
             </li>
             {"\n"}
             <li>
@@ -45,7 +49,7 @@ export default function WorldFoodGift() {
                   <path d={"M6 20c2-6 6-10 12-13"}></path>
                 </svg>
               </span>
-              <span>{"تسليط الضوء على التراث الثقافي وقيمته."}</span>
+              <span>{t("تسليط الضوء على التراث الثقافي وقيمته.", "Highlighting cultural heritage and its value.")}</span>
             </li>
             {"\n"}
             <li>
@@ -63,7 +67,7 @@ export default function WorldFoodGift() {
                   <path d={"m8 12-2 9 6-3 6 3-2-9"}></path>
                 </svg>
               </span>
-              <span>{"تحقيق الاعتراف الدولي وتعزيز السمعة."}</span>
+              <span>{t("تحقيق الاعتراف الدولي وتعزيز السمعة.", "Gaining international recognition and enhancing reputation.")}</span>
             </li>
             {"\n"}
             <li>
@@ -81,7 +85,7 @@ export default function WorldFoodGift() {
                   <path d={"m9 13 4 3m-1-6 2 2"}></path>
                 </svg>
               </span>
-              <span>{"فتح باب التعاون والشراكات الدولية."}</span>
+              <span>{t("فتح باب التعاون والشراكات الدولية.", "Opening the door to international cooperation and partnerships.")}</span>
             </li>
             {"\n"}
             <li>
@@ -99,7 +103,7 @@ export default function WorldFoodGift() {
                   <path d={"M6 12v5c3 3 9 3 12 0v-5m4-3v8"}></path>
                 </svg>
               </span>
-              <span>{"تعزيز التعليم والتوعية حول التراث الغذائي."}</span>
+              <span>{t("تعزيز التعليم والتوعية حول التراث الغذائي.", "Promoting education and awareness of food heritage.")}</span>
             </li>
           </ul>
         </div>
@@ -107,7 +111,7 @@ export default function WorldFoodGift() {
           <div className={"fg2-ring"}>
             <div className={"fg2-photo-clip"}>
               <img
-                alt={"المشاركون في تحدي هدايا الطعام العالمي"}
+                alt={t("المشاركون في تحدي هدايا الطعام العالمي", "Participants in the World Food Gift Challenge")}
                 className={"fg2-photo"}
                 src={"/media/world-food-gift-b6489a02a5f0.jpg"}
               />
@@ -130,8 +134,8 @@ export default function WorldFoodGift() {
                 ></path>
               </svg>
             </div>
-            <strong>{"الإعلان عن الفائزين في تحدي"}</strong>
-            <p>{"هدايا الطعام في جزيرة كريت، اليونان"}</p>
+            <strong>{t("الإعلان عن الفائزين في تحدي", "Winners Announced")}</strong>
+            <p>{t("هدايا الطعام في جزيرة كريت، اليونان", "World Food Gift Challenge, Crete, Greece")}</p>
           </div>
         </div>
       </div>

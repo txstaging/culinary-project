@@ -1,4 +1,7 @@
-export default function FeedingPlanetInitiatives() {
+import { getT } from "@/i18n/server";
+
+export default async function FeedingPlanetInitiatives() {
+  const t = await getT();
   return (
     <section
       aria-labelledby={"igcat-initiatives-title"}
@@ -10,17 +13,17 @@ export default function FeedingPlanetInitiatives() {
         {"\n"}
         <header className={"ig-heading"}>
           {"\n"}
-          <p className={"ig-kicker"}>{"المبادرات الرئيسية"}</p>
+          <p className={"ig-kicker"}>{t("المبادرات الرئيسية", "Key Initiatives")}</p>
           {"\n"}
           <h2 id={"igcat-initiatives-title"}>
-            {"أمثلة من المبادرات الخاصة بمعيار"}
+            {t("أمثلة من المبادرات الخاصة بمعيار", "Example Initiatives for the")}
             <br />
-            {"إطعام الكوكب"}
+            {t("إطعام الكوكب", "Feeding the Planet Criterion")}
           </h2>
           {"\n"}
           <p className={"ig-lead"}>
             {
-              "نعمل على تحويل الرؤية إلى واقع ملموس من خلال مبادرات نوعية تحوّل الطموح إلى أثر قابل للقياس."
+              t("نعمل على تحويل الرؤية إلى واقع ملموس من خلال مبادرات نوعية تحوّل الطموح إلى أثر قابل للقياس.", "We are turning vision into tangible reality through distinctive initiatives that transform ambition into measurable impact.")
             }
           </p>
           {"\n"}
@@ -31,7 +34,7 @@ export default function FeedingPlanetInitiatives() {
           <article className={"ig-card"}>
             {"\n"}
             <div className={"ig-card-head"}>
-              <span aria-label={"علم السعودية"} className={"ig-flag"} role={"img"}>
+              <span aria-label={t("علم السعودية", "Flag of Saudi Arabia")} className={"ig-flag"} role={"img"}>
                 <svg
                   aria-hidden={"true"}
                   viewBox={"0 0 36 24"}
@@ -69,18 +72,18 @@ export default function FeedingPlanetInitiatives() {
                   ></path>
                 </svg>
               </span>
-              <h3>{"مشروع الزراعة العضوية"}</h3>
+              <h3>{t("مشروع الزراعة العضوية", "Organic Farming Project")}</h3>
             </div>
             {"\n"}
             <p>
               {
-                "أطلقت منطقة عسير مشروعًا للزراعة العضوية يشمل 21 مزرعة تجريبية تتلقى تدريبًا مكثفًا لتصبح نموذجًا إقليميًا للممارسات الزراعية العضوية المستدامة. يهدف المشروع إلى توسيع قطاع الزراعة العضوية وتشجيع المزارعين التقليديين على التحول إلى الأساليب العضوية عبر دعم حكومي وتدريب فني."
+                t("أطلقت منطقة عسير مشروعًا للزراعة العضوية يشمل 21 مزرعة تجريبية تتلقى تدريبًا مكثفًا لتصبح نموذجًا إقليميًا للممارسات الزراعية العضوية المستدامة. يهدف المشروع إلى توسيع قطاع الزراعة العضوية وتشجيع المزارعين التقليديين على التحول إلى الأساليب العضوية عبر دعم حكومي وتدريب فني.", "Asir Region has launched an organic farming project covering 21 pilot farms that receive intensive training to become a regional model for sustainable organic agricultural practices. The project aims to expand the organic farming sector and encourage conventional farmers to switch to organic methods through government support and technical training.")
               }
             </p>
             {"\n"}
             <footer className={"ig-card-footer"}>
               <span className={"ig-year"}>
-                {"سنة الترشيح "}
+                {t("سنة الترشيح ", "Bid year ")}
                 <b>{"2024"}</b>
               </span>
             </footer>
@@ -90,7 +93,7 @@ export default function FeedingPlanetInitiatives() {
           <article className={"ig-card"}>
             {"\n"}
             <div className={"ig-card-head"}>
-              <span aria-label={"علم إسبانيا"} className={"ig-flag"} role={"img"}>
+              <span aria-label={t("علم إسبانيا", "Flag of Spain")} className={"ig-flag"} role={"img"}>
                 <svg
                   aria-hidden={"true"}
                   viewBox={"0 0 36 24"}
@@ -105,18 +108,18 @@ export default function FeedingPlanetInitiatives() {
                   </g>
                 </svg>
               </span>
-              <h3>{"مصنع الوجبات الجاهزة من المحاصيل الفائضة"}</h3>
+              <h3>{t("مصنع الوجبات الجاهزة من المحاصيل الفائضة", "Ready-Meal Factory Using Surplus Crops")}</h3>
             </div>
             {"\n"}
             <p>
               {
-                "مبادرة في مينوركا لإنشاء مصنع يقوم بتحويل فائض المحاصيل الزراعية الموسمية إلى وجبات جاهزة وطازجة، يتم تنظيف وتقطيع وتعبئة الخضروات والفواكه الفائضة داخل منشأة إنتاجية متخصصة، مع توفير فرص عمل ودخل ثابت، خاصة لدعم ذوي الاحتياجات الخاصة. يسهم المشروع في تقليل الهدر الغذائي وتوفير منتجات محلية صحية للسكان."
+                t("مبادرة في مينوركا لإنشاء مصنع يقوم بتحويل فائض المحاصيل الزراعية الموسمية إلى وجبات جاهزة وطازجة، يتم تنظيف وتقطيع وتعبئة الخضروات والفواكه الفائضة داخل منشأة إنتاجية متخصصة، مع توفير فرص عمل ودخل ثابت، خاصة لدعم ذوي الاحتياجات الخاصة. يسهم المشروع في تقليل الهدر الغذائي وتوفير منتجات محلية صحية للسكان.", "An initiative in Menorca to set up a factory that turns surplus seasonal crops into fresh ready meals. Surplus vegetables and fruit are cleaned, cut and packed in a dedicated production facility, creating jobs and a steady income, particularly for people with disabilities. The project helps reduce food waste and provides healthy local produce for residents.")
               }
             </p>
             {"\n"}
             <footer className={"ig-card-footer"}>
               <span className={"ig-year"}>
-                {"سنة الترشيح "}
+                {t("سنة الترشيح ", "Bid year ")}
                 <b>{"2022"}</b>
               </span>
             </footer>
@@ -126,7 +129,7 @@ export default function FeedingPlanetInitiatives() {
           <article className={"ig-card"}>
             {"\n"}
             <div className={"ig-card-head"}>
-              <span aria-label={"علم السعودية"} className={"ig-flag"} role={"img"}>
+              <span aria-label={t("علم السعودية", "Flag of Saudi Arabia")} className={"ig-flag"} role={"img"}>
                 <svg
                   aria-hidden={"true"}
                   viewBox={"0 0 36 24"}
@@ -164,18 +167,18 @@ export default function FeedingPlanetInitiatives() {
                   ></path>
                 </svg>
               </span>
-              <h3>{"جمعية حفظ النعمة لتقليل هدر الطعام"}</h3>
+              <h3>{t("جمعية حفظ النعمة لتقليل هدر الطعام", "Hifz Al-Nemah Association for Reducing Food Waste")}</h3>
             </div>
             {"\n"}
             <p>
               {
-                "مبادرة تهدف إلى الحد من هدر الطعام من خلال جمع الفائض من الأغذية وإعادة توزيعه على المحتاجين بطريقة منظمة وآمنة. كما تشمل المبادرة حملات توعوية لرفع الوعي المجتمعي بأهمية حفظ النعمة وترشيد الاستهلاك، وتعزيز ثقافة الاستدامة والمسؤولية تجاه الموارد الغذائية."
+                t("مبادرة تهدف إلى الحد من هدر الطعام من خلال جمع الفائض من الأغذية وإعادة توزيعه على المحتاجين بطريقة منظمة وآمنة. كما تشمل المبادرة حملات توعوية لرفع الوعي المجتمعي بأهمية حفظ النعمة وترشيد الاستهلاك، وتعزيز ثقافة الاستدامة والمسؤولية تجاه الموارد الغذائية.", "An initiative that aims to curb food waste by collecting surplus food and redistributing it to people in need in an organised and safe way. It also runs awareness campaigns that highlight the importance of not wasting food and of consuming responsibly, fostering a culture of sustainability and responsibility towards food resources.")
               }
             </p>
             {"\n"}
             <footer className={"ig-card-footer"}>
               <span className={"ig-year"}>
-                {"سنة الترشيح "}
+                {t("سنة الترشيح ", "Bid year ")}
                 <b>{"2024"}</b>
               </span>
             </footer>
@@ -185,7 +188,7 @@ export default function FeedingPlanetInitiatives() {
           <article className={"ig-card"}>
             {"\n"}
             <div className={"ig-card-head"}>
-              <span aria-label={"علم أيرلندا"} className={"ig-flag"} role={"img"}>
+              <span aria-label={t("علم أيرلندا", "Flag of Ireland")} className={"ig-flag"} role={"img"}>
                 <svg
                   aria-hidden={"true"}
                   viewBox={"0 0 36 24"}
@@ -196,18 +199,18 @@ export default function FeedingPlanetInitiatives() {
                   <rect fill={"#FF883E"} height={"24"} width={"12"} x={"24"}></rect>
                 </svg>
               </span>
-              <h3>{"مبادرة Bia لتوزيع الغذاء الفائض"}</h3>
+              <h3>{t("مبادرة Bia لتوزيع الغذاء الفائض", "Bia Surplus Food Redistribution Initiative")}</h3>
             </div>
             {"\n"}
             <p>
               {
-                "ضمن برنامج «كن أكثر اخضرارًا» في غالواي بأيرلندا، أُطلقت مبادرة لإنشاء مستودع غذائي تتبعه منظمة Bia بهدف إعادة توزيع فائض الطعام من الشركات والمحلات إلى الجمعيات الخيرية المحلية. استفادت المبادرة من الأغذية الصالحة التي كانت ستهدر لإطعام الفئات المحتاجة، مما دعم الأمن الغذائي المحلي وساهم في تقليل النفايات الغذائية في الوقت نفسه."
+                t("ضمن برنامج «كن أكثر اخضرارًا» في غالواي بأيرلندا، أُطلقت مبادرة لإنشاء مستودع غذائي تتبعه منظمة Bia بهدف إعادة توزيع فائض الطعام من الشركات والمحلات إلى الجمعيات الخيرية المحلية. استفادت المبادرة من الأغذية الصالحة التي كانت ستهدر لإطعام الفئات المحتاجة، مما دعم الأمن الغذائي المحلي وساهم في تقليل النفايات الغذائية في الوقت نفسه.", "As part of the “Go Greener” programme in Galway, Ireland, an initiative was launched to establish a food warehouse run by the Bia organisation to redistribute surplus food from businesses and shops to local charities. The initiative used good food that would otherwise have been wasted to feed people in need, supporting local food security while also reducing food waste.")
               }
             </p>
             {"\n"}
             <footer className={"ig-card-footer"}>
               <span className={"ig-year"}>
-                {"سنة الترشيح "}
+                {t("سنة الترشيح ", "Bid year ")}
                 <b>{"2018"}</b>
               </span>
             </footer>

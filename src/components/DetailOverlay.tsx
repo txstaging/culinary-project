@@ -3,8 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { BrandLogo } from "./SiteHeader";
 import { navigation } from "@/data/site";
+import { useLang, useT } from "@/i18n/LangProvider";
+import LangToggle from "./LangToggle";
 
 export default function DetailOverlay() {
+  const lang = useLang();
+  const t = useT();
   const [criterion, setCriterion] = useState<string | null>(null);
   const [hasOpened, setHasOpened] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -44,21 +48,22 @@ export default function DetailOverlay() {
   }
 
   return (
-    <div id="tx-detail-screen" className={criterion ? "open" : ""} aria-label="صفحة تفاصيل معايير IGCAT" aria-hidden={!criterion}>
+    <div id="tx-detail-screen" className={criterion ? "open" : ""} aria-label={t("صفحة تفاصيل معايير IGCAT", "IGCAT criteria details")} aria-hidden={!criterion}>
       <div id="tx-detail-header">
         <header className="tx-details-nav">
           <div className="tx-details-brands"><BrandLogo side="right" /></div>
-          <nav id="detailsNav" className={`nav tx-details-links${menuOpen ? " tx-open" : ""}`} aria-label="الانتقال بين أقسام الموقع">
-            {navigation.map((item) => <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label}</a>)}
+          <nav id="detailsNav" className={`nav tx-details-links${menuOpen ? " tx-open" : ""}`} aria-label={t("الانتقال بين أقسام الموقع", "Site sections")}>
+            {navigation.map((item) => <a key={item.href} href={item.href} onClick={() => setMenuOpen(false)}>{item.label[lang]}</a>)}
           </nav>
           <div className="tx-details-controls">
-            <button className="tx-return" type="button" onClick={returnHome}>العودة إلى الرئيسية ←</button>
-            <button className="tx-details-menu" type="button" aria-label={menuOpen ? "إغلاق القائمة" : "فتح القائمة"} aria-expanded={menuOpen} aria-controls="detailsNav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "×" : "☰"}</button>
+            <button className="tx-return" type="button" onClick={returnHome}>{t("العودة إلى الرئيسية ←", "← Back to Home")}</button>
+            <LangToggle />
+            <button className="tx-details-menu" type="button" aria-label={menuOpen ? t("إغلاق القائمة", "Close menu") : t("فتح القائمة", "Open menu")} aria-expanded={menuOpen} aria-controls="detailsNav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? "×" : "☰"}</button>
             <BrandLogo side="left" />
           </div>
         </header>
       </div>
-      {hasOpened && <iframe ref={frame} id="tx-detail-iframe" title="معايير IGCAT الستة بالتفصيل" src="/criteria" onLoad={frameLoaded} />}
+      {hasOpened && <iframe key={lang} ref={frame} id="tx-detail-iframe" title={t("معايير IGCAT الستة بالتفصيل", "The six IGCAT criteria in detail")} src="/criteria" onLoad={frameLoaded} />}
     </div>
   );
 }
