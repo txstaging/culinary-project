@@ -14,13 +14,13 @@ export default function DetailOverlay() {
 
   useEffect(() => {
     function sync() {
-      const match = /^#(criterion-0[1-6])$/.exec(window.location.hash);
+      const match = /^#(criterion-0[1-6]|feeding-planet-initiatives)$/.exec(window.location.hash);
       setCriterion(match?.[1] ?? null);
       if (match) setHasOpened(true);
       setMenuOpen(false);
     }
     function onKey(event: KeyboardEvent) {
-      if (event.key === "Escape" && /^#criterion-0[1-6]$/.test(window.location.hash)) returnHome();
+      if (event.key === "Escape" && /^#(criterion-0[1-6]|feeding-planet-initiatives)$/.test(window.location.hash)) returnHome();
     }
     sync();
     window.addEventListener("hashchange", sync);

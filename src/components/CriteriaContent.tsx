@@ -1,3 +1,5 @@
+import FeedingPlanetInitiatives from "@/components/sections/FeedingPlanetInitiatives";
+
 export default function CriteriaContent() {
   return (
     <>
@@ -122,6 +124,7 @@ export default function CriteriaContent() {
             </span>
           </div>
         </section>
+        <FeedingPlanetInitiatives />
         <section className={"standard"} id={"criterion-02"}>
           <div className={"heading"}>
             <div className={"headingcopy"}>

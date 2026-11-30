@@ -12,7 +12,6 @@ import JourneyInvitation from "@/components/sections/JourneyInvitation";
 import JuryVisit from "@/components/sections/JuryVisit";
 import WorldFoodGift from "@/components/sections/WorldFoodGift";
 import TaifRoseGift from "@/components/sections/TaifRoseGift";
-import FeedingPlanetInitiatives from "@/components/sections/FeedingPlanetInitiatives";
 import JoinJourney from "@/components/sections/JoinJourney";
 import SiteFooter from "@/components/SiteFooter";
 import DetailOverlay from "@/components/DetailOverlay";
@@ -37,7 +36,6 @@ export default function HomePage() {
       <ExecutiveCommittee />
       <ProjectGovernance />
       <Partners />
-      <FeedingPlanetInitiatives />
       <JoinJourney />
       <SiteFooter />
       <DetailOverlay />
