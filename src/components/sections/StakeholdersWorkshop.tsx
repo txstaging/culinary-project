@@ -14,9 +14,9 @@ export default async function StakeholdersWorkshop() {
           {"\n    "}
           <div className={"tx-stakeholders__copy"}>
             {"\n      "}
-            <span className={"tx-eyeline"}>{t("تحضير لملف الترشيح مع أصحاب المصلحة", "Preparing the Bid Book with Stakeholders")}</span>
+            <span className={"tx-eyeline"}>{t("ورشة عمل مع أصحاب المصلحة", "Stakeholders' Workshop")}</span>
             {"\n      "}
-            <h2 id={"tx-workshop-title"}>{t("ورشة عمل مع أصحاب المصلحة", "Stakeholders' Workshop")}</h2>
+            <h2 id={"tx-workshop-title"}>{t("تحضير لملف الترشيح مع أصحاب المصلحة", "Preparing the Bid Book with Stakeholders")}</h2>
             {"\n      "}
             <p>
               {t(
