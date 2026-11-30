@@ -7,7 +7,7 @@ export default async function WhyGastronomy() {
       <div className={"taif-why__inner"}>
         {"\n"}
         <div className={"taif-why__copy"}>
-          <p className={"taif-why__eyebrow"}>{t("الطائف • إرث ثقافي وتجارب ملهمة", "Taif • Cultural Heritage and Inspiring Experiences")}</p>
+          <p className={"taif-why__eyebrow"}>{t("جدة والطائف • إرث ثقافي وتجارب ملهمة", "Jeddah & Taif • Cultural Heritage and Inspiring Experiences")}</p>
           <h2 id={"taif-title"}>{t("لماذا فنون الطهي؟", "Why Gastronomy?")}</h2>
           {"\n"}
           <p className={"taif-why__intro"}>

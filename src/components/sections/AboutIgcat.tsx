@@ -15,7 +15,15 @@ export default async function AboutIgcat() {
               src={"/media/about-igcat-b6c54f3e563c.png"}
               alt={t("ترشيح جدة والطائف كمنطقة طهي عالمية", "Jeddah and Taif's bid to become a World Region of Gastronomy")}
             />
-            <span className="igcat-card-label">IGCAT</span>
+            <div className="igcat-card-label">
+              <img
+                src="/media/igcat-logo.jpeg"
+                alt={t("شعار المعهد الدولي لفنون الطهي والثقافة والفنون والسياحة – IGCAT", "International Institute of Gastronomy, Culture, Arts and Tourism – IGCAT logo")}
+                width={620}
+                height={228}
+                loading="lazy"
+              />
+            </div>
             {"\n      "}
           </div>
           {"\n      "}

@@ -83,7 +83,7 @@ export default async function Partners() {
           <article className={"tx-logo-card partner"}>
             <div className={"tx-logo-frame"}>
               <img
-                src={"/media/partners-a50f7bda5ec3.webp"}
+                src={"/media/wrth-logo.jpeg"}
                 alt={t("شعار المعهد الملكي للفنون التقليدية – ورث", "Royal Institute of Traditional Arts – Wrth logo")}
                 loading={"lazy"}
               />

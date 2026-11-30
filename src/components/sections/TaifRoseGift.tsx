@@ -11,7 +11,17 @@ export default async function TaifRoseGift() {
       {"\n"}
       <div className={"header"}>
         {"\n"}
-        <div className={"eyebrow"}>{t("المعهد الملكي للفنون التطبيقية", "Royal Institute of Applied Arts")}</div>
+        <div className="rose-institute">
+          <img
+            className="rose-institute__logo"
+            src="/media/wrth-logo.jpeg"
+            alt={t("شعار المعهد الملكي للفنون التقليدية – ورث", "Royal Institute of Traditional Arts – Wrth logo")}
+            width={1600}
+            height={723}
+            loading="lazy"
+          />
+          <div className={"eyebrow"}>{t("المعهد الملكي للفنون التقليدية – ورث", "Royal Institute of Traditional Arts – Wrth")}</div>
+        </div>
         {"\n"}
         <div className={"award"}>
           {"\n"}

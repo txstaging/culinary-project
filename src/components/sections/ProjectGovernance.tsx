@@ -82,14 +82,6 @@ export default async function ProjectGovernance() {
             </div>
           </div>
         </div>
-        <a
-          className="gov-jump"
-          href="/downloads/Jeddah-Taif-Governance.pdf"
-          download="Jeddah-Taif-Governance.pdf"
-          aria-label={t("تحميل تقرير حوكمة المشروع PDF", "Download the Project Governance report (PDF)")}
-        >
-          {t("عرض المزيد ", "View More ")}<span aria-hidden="true">↗</span>
-        </a>
       </div>
     </section>
   );
