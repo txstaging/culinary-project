@@ -7,6 +7,7 @@ import StakeholdersWorkshop from "@/components/sections/StakeholdersWorkshop";
 import ExecutiveCommittee from "@/components/sections/ExecutiveCommittee";
 import ProjectGovernance from "@/components/sections/ProjectGovernance";
 import Partners from "@/components/sections/Partners";
+import News from "@/components/sections/News";
 import NominationFile from "@/components/sections/NominationFile";
 import JourneyInvitation from "@/components/sections/JourneyInvitation";
 import JuryVisit from "@/components/sections/JuryVisit";
@@ -36,6 +37,7 @@ export default function HomePage() {
       <ExecutiveCommittee />
       <ProjectGovernance />
       <Partners />
+      <News />
       <JoinJourney />
       <SiteFooter />
       <DetailOverlay />
