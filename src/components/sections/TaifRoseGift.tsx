@@ -73,6 +73,10 @@ export default async function TaifRoseGift() {
               <strong>{t("رغد الرغلاني", "Raghad Al-Raghlani")}</strong>
               {t(" تنفيذ العمل الحرفي للمنتج، بما يعكس التكامل بين الموروث الحرفي والتصميم المعاصر.", " carried out its handcrafting, reflecting the harmony between traditional craftsmanship and contemporary design.")}
             </p>
+            <a className="btn btn-primary" href="https://rgdheritage.netlify.app/" target="_blank" rel="noopener noreferrer">
+              {t("تعرف على مجموعة RGD Heritage", "Discover the RGD Heritage Collection")}
+              <span aria-hidden="true">↗</span>
+            </a>
             {"\n"}
           </div>
           {"\n"}

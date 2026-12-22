@@ -3810,8 +3810,14 @@ section[id] {
   line-height: 1.95;
   color: #25313a;
 }
-.rose-section .story p:last-child {
-  margin-bottom: 0;
+.rose-section .story .btn {
+  gap: 10px;
+  text-align: center;
+  text-wrap: balance;
+}
+.rose-section .story .btn:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 4px;
 }
 .rose-section .mini-points {
   display: grid;
